@@ -1,0 +1,28 @@
+# Credentials — never commit these
+*.env
+.env.*
+secrets/
+credentials/
+*.pass
+*.key
+id_rsa
+id_rsa.pub
+
+# Backup files created by scripts
+/backups/
+*.tar.gz
+*.sql.gz
+
+# Logs
+*.log
+/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
